@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.10",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.10/Seatback-IFE-Installer.exe",
-    "size":  9372160,
-    "sha256":  "2F414CB3030B94BBE45C22BFBCE5839B8324306DE80004C07447F8D66CFED5B0",
-    "notes":  "A350 and 777:\n• Improved: Without a SimBrief plan, the screens now find the airline from the livery\u0027s name too. Liveries that don\u0027t give an ATC airline, like the Turkish Airlines A350 in MSFS 2024, now get their airline\u0027s screens."
+    "version":  "3.6.11",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.11/Seatback-IFE-Installer.exe",
+    "size":  9354240,
+    "sha256":  "0628DBE6A5B16916C574C46A3C55287D20DE7EF1C89EF4E185875A062F358785",
+    "notes":  "A350 and 777:\n• Fixed: Thin seams inside letters on the screens (in words like Destination or Duty free) are gone.\n• Improved: The airline logo in the screens\u0027 top bar and on the cabin panel is sharper."
 }
