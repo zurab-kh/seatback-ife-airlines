@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.11",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.11/Seatback-IFE-Installer.exe",
-    "size":  9354240,
-    "sha256":  "0628DBE6A5B16916C574C46A3C55287D20DE7EF1C89EF4E185875A062F358785",
-    "notes":  "A350 and 777:\n• Fixed: Thin seams inside letters on the screens (in words like Destination or Duty free) are gone.\n• Improved: The airline logo in the screens\u0027 top bar and on the cabin panel is sharper."
+    "version":  "3.6.12",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.12/Seatback-IFE-Installer.exe",
+    "size":  9355264,
+    "sha256":  "B44076112D8FC4CDA3B102384B56F6ECE95D9F22ACF22AFA3D2C6B8762A8A9E7",
+    "notes":  "A350 and 777:\n• New: Ultra screen quality, twice as sharp as Sharp, for close looks and screenshots. Only for graphics cards of 24 GB or more.\nApp:\n• New: Safety video sound in the Cabin app\u0027s tray menu. Turn it off to show your safety video silent, for example when SayIntentions or Universal Announcer gives the briefing."
 }
