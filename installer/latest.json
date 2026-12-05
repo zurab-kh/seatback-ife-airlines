@@ -1,7 +1,7 @@
 {
-    "version":  "3.6.12",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.12/Seatback-IFE-Installer.exe",
-    "size":  9355264,
-    "sha256":  "B44076112D8FC4CDA3B102384B56F6ECE95D9F22ACF22AFA3D2C6B8762A8A9E7",
-    "notes":  "A350 and 777:\n• New: Ultra screen quality, twice as sharp as Sharp, for close looks and screenshots. Only for graphics cards of 24 GB or more.\nApp:\n• New: Safety video sound in the Cabin app\u0027s tray menu. Turn it off to show your safety video silent, for example when SayIntentions or Universal Announcer gives the briefing."
+    "version":  "3.6.13",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v3.6.13/Seatback-IFE-Installer.exe",
+    "size":  9370624,
+    "sha256":  "2C4570B38FB89DDE6EEF57213EEFFC3260FB63AED7CF5F5D3ED7654DD57EBAB6",
+    "notes":  "A350 and 777:\n• New: Playlists. Tap + on your own films, music tracks and YouTube videos to put them on My playlist. Films on it lead the row and play one after another, the music plays as the album My playlist, and the videos as a YouTube shelf of their own. They are kept in Documents\\Seatback IFE for the next flights.\n• New: Tap anywhere on the progress bar of a film, video or track to go to that moment.\n• New: Films, videos and music are heard where you are: fully in the cabin, quieter on the flight deck with the door open, not at all behind the closed door or outside the aircraft.\n• Improved: Films and YouTube videos are sharper at Sharp and Ultra screen quality, up to 1280x720 on Ultra.\n• Improved: Screens left on the flight pages show them in a random mix, without a pattern along the row.\n• Fixed: The safety video could be heard from outside the aircraft."
 }
