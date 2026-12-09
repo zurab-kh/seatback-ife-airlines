@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.2",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.2/Seatback-IFE-Installer.exe",
-    "size":  45037568,
-    "sha256":  "0C313D780D846AF0B482D2F930347FEB1F6089798F7D7E2182CF89DF79DA0E2E",
-    "notes":  "A350:\n• New: Music playlists of your own, as many as you like. The + beside a track adds it to any of them or to a new one you name. In a playlist, move tracks up or down, take them off, rename it or delete it.\n• Improved: The night side on the Map page is clearly visible again, with a warm line where the sun is setting.\n• Improved: The night map on the home menu, the screensaver and Below you follows the sun: day colours where it is day, city lights only where it is night.\n• Improved: Without a flight plan, the home menu says what is missing: your SimBrief ID, or a plan made on SimBrief.\n• Fixed: Below you puts its map at the ring\u0027s own scale, so the towns sit on the right coasts (Cairns was shown near Adelaide).\n• Fixed: The flight full screen stays open, instead of going back to the welcome after two minutes.\n777:\n• Improved: Each of your music playlists shows as an album in Music.\nApp:\n• Fixed: Seatback IFE on your phone or tablet with another aircraft, such as the Fenix, finds your SimBrief ID even when the field in Settings is empty and the A350 takes it from its tablet.\n• Improved: The phone and tablet screens get the same playlists, maps and fixes as the A350."
+    "version":  "4.1.3",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.3/Seatback-IFE-Installer.exe",
+    "size":  45038080,
+    "sha256":  "EDAEBA63C0CEA06E51B38D2836C46181AD738972EE6FD1B689AEA77503511A72",
+    "notes":  "A350:\n• Fixed: The Map page could show only the line where the sun sets, without the night shading beside it.\nApp:\n• Improved: The phone and tablet screens get the same fix."
 }
