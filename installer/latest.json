@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.3",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.3/Seatback-IFE-Installer.exe",
-    "size":  45038080,
-    "sha256":  "EDAEBA63C0CEA06E51B38D2836C46181AD738972EE6FD1B689AEA77503511A72",
-    "notes":  "A350:\n• Fixed: The Map page could show only the line where the sun sets, without the night shading beside it.\nApp:\n• Improved: The phone and tablet screens get the same fix."
+    "version":  "4.1.4",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.4/Seatback-IFE-Installer.exe",
+    "size":  45041664,
+    "sha256":  "BC2904E440A9794408D91DE8D2AA0A74880AC18638FD45C4285A5DCAA469167F",
+    "notes":  "A350:\n• Fixed: Seatback IFE works with the iniBuilds A350 2.0 update. After iniBuilds updates your A350, close the sim and press Update on the A350 card.\n• Fixed: The Singapore ULR cabin keeps its seat screens, wall screens and window shades in the 2.0 cabin.\n• Fixed: Cabin lighting no longer takes over the coloured cabin lights iniBuilds added in 2.0."
 }
