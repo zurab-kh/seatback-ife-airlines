@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.6",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.6/Seatback-IFE-Installer.exe",
-    "size":  45043200,
-    "sha256":  "A5CDF006072249A4AB988DADE5D87A62DD30C23AC3848C4CA4D27EC64F5F0367",
-    "notes":  "A350:\n• Fixed: The night side on the Map page shows again. It had not been drawn at all in the sim, only the sunset line."
+    "version":  "4.1.7",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.7/Seatback-IFE-Installer.exe",
+    "size":  45051904,
+    "sha256":  "97CD939E9D8DF203F639C74FFF688AFD07E2C2EF7E31EDBA65F10CFF971B75EE",
+    "notes":  "App:\n• Fixed: Installing on an A350 that had the mod before no longer stops with an error about mouse rectangles when the earlier install\u0027s record is in another folder (after moving the Community folder). The installer finds it on its own and carries on.\n• Improved: After every install the installer checks each file it wrote and writes again any that isn\u0027t right."
 }
