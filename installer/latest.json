@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.7",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.7/Seatback-IFE-Installer.exe",
-    "size":  45051904,
-    "sha256":  "97CD939E9D8DF203F639C74FFF688AFD07E2C2EF7E31EDBA65F10CFF971B75EE",
-    "notes":  "App:\n• Fixed: Installing on an A350 that had the mod before no longer stops with an error about mouse rectangles when the earlier install\u0027s record is in another folder (after moving the Community folder). The installer finds it on its own and carries on.\n• Improved: After every install the installer checks each file it wrote and writes again any that isn\u0027t right."
+    "version":  "4.1.8",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.8/Seatback-IFE-Installer.exe",
+    "size":  45137408,
+    "sha256":  "82F9C253A953E42AD0B1F46EDEC7EEA0EB143D90C86928222024121865CCE84A",
+    "notes":  "App:\n• Fixed: An A350 that kept changes from an earlier install of the mod, with no record of that install left anywhere, now installs. The installer turns those files back into iniBuilds\u0027 own first, so Uninstall still gives the aircraft back exactly as iniBuilds made it."
 }
