@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.5",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.5/Seatback-IFE-Installer.exe",
-    "size":  45042176,
-    "sha256":  "390FD6B04B1E3AC96E55557D6FAE34E06440FDA0D0D04E909F3FF3DD3E1257F3",
-    "notes":  "A350:\n• Fixed: The night side on the Map page is clearly darker, with a clear edge at sunset. It had been barely visible over the satellite map.\n• Fixed: The safety cards\u0027 title is no longer hidden behind a black box where the seat number sits."
+    "version":  "4.1.6",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.6/Seatback-IFE-Installer.exe",
+    "size":  45043200,
+    "sha256":  "A5CDF006072249A4AB988DADE5D87A62DD30C23AC3848C4CA4D27EC64F5F0367",
+    "notes":  "A350:\n• Fixed: The night side on the Map page shows again. It had not been drawn at all in the sim, only the sunset line."
 }
