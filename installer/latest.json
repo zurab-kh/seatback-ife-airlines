@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.9",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.9/Seatback-IFE-Installer.exe",
-    "size":  45149184,
-    "sha256":  "6769515180536D3E6D5B361610B00927C52BF75A969EDC5155B724C711F15111",
-    "notes":  "A350:\n• Fixed: Open All and Close All on the FAP move every window shade in the cabin, the Singapore ULR included. Shades by the doors and in rows whose screens were out of view stayed put before.\n• Fixed: The Route page\u0027s country list moves along with the flight on long routes instead of stopping at the first eleven.\n\nApp:\n• Fixed: The music level you set in the Windows volume mixer stays, from track to track and in the next sim session. It went back to full at every track.\n• Fixed: Films, music and YouTube go quiet the moment you switch to an outside view, and stay quiet there. They could come back at full volume after a few seconds outside.\n\n777:\n• Fixed: The Route page\u0027s country list moves along with the flight on long routes."
+    "version":  "4.1.10",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.10/Seatback-IFE-Installer.exe",
+    "size":  45151232,
+    "sha256":  "B7D933C89087F16679F25CA2C899B949868DAE831BCD4A645D4901AA6144DCB6",
+    "notes":  "A350:\n• Fixed: The cabin\u0027s light stays out of the flight deck. It lit the pilots\u0027 seats and the pedestal through the closed door.\n• Fixed: Every tab on the Flight pages shows its whole name again. With the seat number in the bar, Map, Route, Timeline and the others were cut short."
 }
