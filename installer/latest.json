@@ -1,7 +1,7 @@
 {
-    "version":  "4.1.10",
-    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.10/Seatback-IFE-Installer.exe",
-    "size":  45151232,
-    "sha256":  "B7D933C89087F16679F25CA2C899B949868DAE831BCD4A645D4901AA6144DCB6",
-    "notes":  "A350:\n• Fixed: The cabin\u0027s light stays out of the flight deck. It lit the pilots\u0027 seats and the pedestal through the closed door.\n• Fixed: Every tab on the Flight pages shows its whole name again. With the seat number in the bar, Map, Route, Timeline and the others were cut short."
+    "version":  "4.1.11",
+    "url":  "https://github.com/zurab-kh/seatback-ife-airlines/releases/download/installer-v4.1.11/Seatback-IFE-Installer.exe",
+    "size":  45165568,
+    "sha256":  "9256B88FD7AA404E68459AF7386CD7F77290712EC8468883BA07E47171E409CE",
+    "notes":  "A350:\n• New: Route on the maps, in the app\u0027s Settings: along your SimBrief waypoints, or straight to the destination.\n• Fixed: The cabin gets properly dark at night. On the A350 V2, iniBuilds\u0027 own coloured cabin lights stayed on over every scene of the mod, Sleep and Night Mode too, and the attendant panel couldn\u0027t dim them.\n• Improved: Sleep, Relax, the climb and the dimmed take-off and landing are darker at night.\n• Fixed: The attendant panel shows the flight you are on. It could keep an earlier flight\u0027s number, route and times.\n• Fixed: Passengers join the airline\u0027s club again, and their miles count after each flight.\n• Fixed: The Timeline follows SimBrief\u0027s departure time and taxi time, with the departure as its own moment. The take-off always read 20 minutes from now.\n• Fixed: Films, music and YouTube keep their level when you move through the cabin with the drone camera.\n777:\n• New: Route on the maps, in the app\u0027s Settings: along your SimBrief waypoints, or straight to the destination.\n• Fixed: The maps show the way ahead along your SimBrief waypoints.\nApp:\n• Fixed: When Microsoft Edge doesn\u0027t start for YouTube, the Cabin app tries again on its own, with a fresh profile and then without the graphics card.\n• Fixed: With a leftover, incomplete A350 folder beside the real one, the installer now picks the complete one."
 }
